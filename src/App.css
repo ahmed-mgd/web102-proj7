@@ -1,0 +1,180 @@
+/* Base styles */
+body, #root {
+  font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  background: linear-gradient(120deg, #232946 0%, #121629 100%);
+  color: #eaeaea;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1rem;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #eebf3f;
+  letter-spacing: 1px;
+  margin-bottom: 0.5em;
+  font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  text-shadow: 1px 2px 8px #12162944;
+}
+
+/* Card styles */
+.card, .book-detail-container, .crewmate-card {
+  background: #232946;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(18, 22, 41, 0.18);
+  padding: 2em;
+  margin: 1.5em auto;
+  max-width: 500px;
+  color: #eaeaea;
+}
+
+.crewmate-card {
+  border: 1px solid #393e6e;
+  margin: 1em auto;
+  padding: 1.5em;
+  background: #232946;
+  transition: box-shadow 0.2s;
+}
+.crewmate-card:hover {
+  box-shadow: 0 8px 32px #12162955;
+}
+
+/* Buttons */
+button, .btn, a.button-link {
+  font-family: inherit;
+  font-size: 1em;
+  padding: 0.6em 1.4em;
+  border-radius: 6px;
+  border: none;
+  margin: 0.3em;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+button[type="submit"], .btn, a.button-link {
+  background: #393e6e;
+  color: #eaeaea;
+}
+
+button[type="submit"]:hover, .btn:hover, a.button-link:hover {
+  background: #232946;
+  color: #eebf3f;
+}
+
+button[type="button"].delete, .btn.delete {
+  background: #e63946;
+  color: #fff;
+}
+button[type="button"].delete:hover, .btn.delete:hover {
+  background: #b71c1c;
+}
+
+button[type="button"].edit, .btn.edit, a.button-link.edit {
+  background: #3f8efc;
+  color: #fff;
+}
+button[type="button"].edit:hover, .btn.edit:hover, a.button-link.edit:hover {
+  background: #1a4fa3;
+}
+
+a {
+  color: #eebf3f;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Form styles */
+form {
+  background: #232946;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px #12162933;
+  padding: 2em;
+  margin: 2em auto;
+  max-width: 400px;
+  color: #eaeaea;
+}
+
+input[type="text"], input[type="number"], input[type="password"], input[type="email"], input, select {
+  width: 100%;
+  padding: 0.7em;
+  margin: 0.7em 0 1.2em 0;
+  border: 1px solid #393e6e;
+  border-radius: 6px;
+  background: #181b2a;
+  color: #eaeaea;
+  font-size: 1em;
+  box-sizing: border-box;
+}
+
+input[type="radio"] {
+  margin-right: 0.5em;
+  accent-color: #eebf3f;
+}
+
+label {
+  margin-right: 1.5em;
+  font-size: 1em;
+  color: #eebf3f;
+}
+
+/* Crew Summary Stats */
+.CrewSummaryStats, .crew-summary-stats {
+  background: #181b2a;
+  border-radius: 10px;
+  padding: 1.5em;
+  margin: 2em auto;
+  max-width: 500px;
+  color: #eaeaea;
+  box-shadow: 0 2px 12px #12162933;
+}
+.CrewSummaryStats ul, .crew-summary-stats ul {
+  padding-left: 1.2em;
+}
+.CrewSummaryStats li, .crew-summary-stats li {
+  margin-bottom: 0.5em;
+}
+
+/* Utility */
+hr {
+  border: none;
+  border-top: 1px solid #393e6e;
+  margin: 2em 0;
+}
+
+@media (max-width: 600px) {
+  .card, .book-detail-container, .crewmate-card, form, .CrewSummaryStats, .crew-summary-stats {
+    padding: 1em;
+    max-width: 98vw;
+  }
+  body, #root {
+    padding: 0.5em;
+  }
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: row;
+  gap: 2em;
+  margin: 1em 0;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  font-size: 1.1em;
+  color: #eebf3f;
+  gap: 0.5em;
+  cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+  accent-color: #eebf3f;
+  margin: 0;
+}
+
